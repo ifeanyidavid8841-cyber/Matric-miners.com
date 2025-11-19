@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - Trading Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Trading Platform</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="login.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Dashboard</h2>
+
+    <section id="account">
+      <h3>Account Info</h3>
+      <p>Username: <span id="username">user</span></p>
+      <p>Balance: $<span id="balance">5000</span></p>
+    </section>
+
+    <section id="market">
+      <h3>Market Prices</h3>
+      <p>Bitcoin Price: $<span id="btc-price">10000</span></p>
+      <button onclick="buyBTC()">Buy $100 BTC</button>
+    </section>
+
+    <section id="trades">
+      <h3>Trade History</h3>
+      <ul id="trade-list">
+        <li>No trades yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
